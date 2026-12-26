@@ -166,6 +166,31 @@ article b{color:#fff}
 footer{border-top:1px solid var(--line);padding:24px 0 44px;text-align:center;color:var(--muted2);font-size:12px}
 
 /* ============ 横屏 / 桌面适配 ============ */
+/* 大屏（≥1400px）横屏适配：容器加宽，多列区块吃满 */
+@media (min-width: 1400px){
+  .wrap{max-width:1280px;padding:0 40px}
+  .hero{padding:130px 0 95px}
+  .hero h1{font-size:62px}
+  .hero p.sub{font-size:18px;max-width:640px}
+  .carousel{height:300px}
+  .stats{max-width:1080px;gap:20px}
+  .stat b{font-size:34px}
+  section{padding:64px 0}
+  h2.sec{font-size:36px}
+  p.sec-sub{font-size:15px}
+  #fuwu .price-row,#baozhang .price-row{gap:18px}
+  #why .price-row{gap:16px}
+  .price-card{padding:30px 28px}
+  .price-card .p{font-size:46px}
+  .price-card li{font-size:14.5px}
+  .step-d{gap:18px}
+  .step-d h3{font-size:17px}
+  .step-d p{font-size:14px}
+  #faq .faq-col,#wenku{gap:0 20px}
+  .card{padding:24px 26px}
+  #lianxi .cta{gap:56px}
+}
+
 @media (min-width: 900px){
   .wrap{max-width:1080px;padding:0 32px}
 
