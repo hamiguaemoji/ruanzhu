@@ -23,12 +23,34 @@ nav a.n:hover,nav a.n.on{color:var(--cyan)}
 
 /* Hero：纯黑 + 中央紫辉光 */
 .hero{position:relative;overflow:hidden;padding:78px 0 60px;text-align:center;background:#000}
-.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;animation:breath 6s ease-in-out infinite,drift 10s ease-in-out infinite;
   background:radial-gradient(720px 420px at 50% 26%,rgba(123,47,247,.20),transparent 62%),
              radial-gradient(600px 380px at 50% 85%,rgba(0,212,255,.10),transparent 60%)}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:72px;
   background:linear-gradient(180deg,transparent,rgba(10,12,18,.9));pointer-events:none}
 .hero .wrap{position:relative;z-index:2}
+
+/* Hero 轮播：三句轮切 + 辉光呼吸 */
+.carousel{position:relative;height:230px;margin-top:16px}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  opacity:0;transform:translateY(14px);transition:opacity .9s ease,transform .9s ease;pointer-events:none}
+.slide.on{opacity:1;transform:translateY(0)}
+.hero::before{animation:breath 6s ease-in-out infinite}
+@keyframes breath{
+  0%,100%{opacity:.75}
+  50%{opacity:1.15}
+}
+@keyframes drift{
+  0%{background-position:50% 26%,50% 85%}
+  50%{background-position:44% 20%,56% 92%}
+  100%{background-position:50% 26%,50% 85%}
+}
+/* 渐变描边呼吸徽章 */
+.badge{animation:badgeGlow 3s ease-in-out infinite}
+@keyframes badgeGlow{
+  0%,100%{box-shadow:0 0 0 rgba(0,212,255,0)}
+  50%{box-shadow:0 0 18px rgba(0,212,255,.35)}
+}
 .badge{display:inline-block;font-size:12px;letter-spacing:.2em;font-weight:700;color:var(--cyan);
   border:1px solid rgba(0,212,255,.4);border-radius:99px;padding:7px 16px;background:rgba(0,212,255,.06)}
 .hero h1{font-size:clamp(32px,7.5vw,48px);font-weight:900;line-height:1.15;margin:20px 0 10px;

@@ -22,8 +22,20 @@
 <header class="hero">
   <div class="wrap">
     <span class="badge">SOFTWARE COPYRIGHT SERVICE</span>
-    <h1>软件著作权申请<br>一站式代办</h1>
-    <p class="sub">您只需提供软件源码或想法 · 我们整理全套申请材料 · 覆盖软著申请全流程，足不出户轻松拿证</p>
+    <div class="carousel">
+      <div class="slide s1">
+        <h1>软件著作权申请<br>一站式代办</h1>
+        <p class="sub">您只需提供软件源码或想法 · 我们整理全套申请材料 · 足不出户轻松拿证</p>
+      </div>
+      <div class="slide s2">
+        <h1>未成功下证<br>费用全额退还</h1>
+        <p class="sub">全套代办 · 从提交到下证全程跟进 · 被驳回免费改到可提交</p>
+      </div>
+      <div class="slide s3">
+        <h1>没有软件？<br>我们为你真实定制</h1>
+        <p class="sub">真实开发 + 全套代办 + 上架华为应用市场 · 一站式交付</p>
+      </div>
+    </div>
     <div class="stats">
       <div class="stat"><b>2 件</b><span>软著材料整理完成</span></div>
       <div class="stat"><b>60 页</b><span>标准程序鉴别材料</span></div>
@@ -171,6 +183,18 @@
 </div>
 
 <footer>哈密瓜工作室 · 软件著作权代办 · 干货文库持续更新中</footer>
+<script>
+(function(){
+  var slides=document.querySelectorAll('.carousel .slide');
+  if(!slides.length)return;
+  var i=0;slides[0].classList.add('on');
+  setInterval(function(){
+    slides[i].classList.remove('on');
+    i=(i+1)%slides.length;
+    slides[i].classList.add('on');
+  },3800);
+})();
+</script>
 
 </body>
 </html>
