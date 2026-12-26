@@ -1,9 +1,9 @@
 :root{
   --bg:#0a0c12; --cyan:#00d4ff; --purple:#7b2ff7; --gold:#ffb300;
-  --text:#fff; --muted:#8b96a8; --muted2:#6b7a90;
-  --cardbg:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));
-  --cardbg2:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03));
-  --line:rgba(255,255,255,.09);
+  --text:#fff; --muted:#aab6c8; --muted2:#93a1b5;
+  --cardbg:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.05));
+  --cardbg2:linear-gradient(160deg,rgba(255,255,255,.15),rgba(255,255,255,.07));
+  --line:rgba(255,255,255,.16);
   --grad:linear-gradient(135deg,#7b2ff7,#00d4ff);
   --radius:16px;
 }
