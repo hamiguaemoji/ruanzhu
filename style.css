@@ -184,10 +184,10 @@ footer{border-top:1px solid var(--line);padding:24px 0 44px;text-align:center;co
   h2.sec{font-size:32px}
   p.sec-sub{font-size:14px;margin-bottom:34px}
 
-  /* 套餐三卡并排，定制卡与两卡同行 */
+  /* 套餐三卡并排，定制卡占满整行 */
   #fuwu .price-row:first-of-type{display:grid;grid-template-columns:1fr 1.15fr}
   #fuwu .price-row{display:grid;grid-template-columns:repeat(3,1fr)}
-  #fuwu .price-card[style*="flex:1 1 100%"]{grid-column:3}
+  #fuwu .price-card[style*="flex:1 1 100%"]{grid-column:1 / -1}
   .price-card .p{font-size:42px}
   .price-card li{font-size:13.5px}
 
