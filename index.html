@@ -8,6 +8,63 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<!-- 顶栏(隐盾式) -->
+<style>
+.topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:14px;
+        padding:10px 20px;background:rgba(11,15,21,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line,#243040)}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:#e8ecf4;flex:0 0 auto}
+.brand img{width:26px;height:26px;border-radius:8px}
+.brand b{font-size:15px;font-weight:700;letter-spacing:.5px}
+.topnav{display:flex;gap:4px;margin-left:8px}
+.topnav a{color:#a9b6c6;text-decoration:none;font-size:13.5px;padding:7px 12px;border-radius:9px;white-space:nowrap}
+.topnav a:hover{color:#e8ecf4;background:rgba(255,255,255,.06)}
+.topnav a.cur{color:#e8ecf4;background:rgba(59,130,246,.18)}
+.topbar-sp{flex:1}
+.topbar-copy{font-size:13.5px;color:#fff;background:#3b82f6;padding:8px 16px;border-radius:10px;font-weight:600;flex:0 0 auto;border:none;cursor:pointer;text-decoration:none;display:inline-block;white-space:nowrap}
+.topbar-menu{display:none;background:#151c26;border:1px solid #243040;color:#e8ecf4;font-size:15px;padding:7px 11px;border-radius:10px;font-family:inherit;cursor:pointer}
+@media(max-width:900px){.topnav{display:none}.topbar-menu{display:block}}
+@media(max-width:600px){.brand b{font-size:14px}.topbar{padding:10px 14px}.topbar-copy{padding:7px 12px;font-size:12.5px}}
+.drawer-mask{position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:.22s;z-index:60}
+.drawer-mask.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;left:0;bottom:0;width:236px;background:#0f1620;border-right:1px solid #243040;
+        transform:translateX(-100%);transition:transform .24s ease;z-index:61;padding:16px 12px;overflow-y:auto}
+.drawer.on{transform:translateX(0)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:2px 6px 14px;font-size:15px;font-weight:700;border-bottom:1px solid #243040;margin-bottom:8px;color:#e8ecf4}
+.drawer-close{background:none;border:none;color:#a9b6c6;font-size:22px;line-height:1;font-family:inherit;cursor:pointer}
+.drawer a{display:block;color:#e8ecf4;text-decoration:none;font-size:14px;padding:11px 8px;border-radius:9px}
+.drawer a:active{background:rgba(255,255,255,.06)}
+.dicon{width:18px;height:18px;border-radius:5px;margin-right:8px;vertical-align:-4px}
+</style>
+<div class="topbar">
+  <a class="brand" href="/"><img src="melon.png" alt="哈密瓜工作室"><b>哈密瓜工作室</b></a>
+  <nav class="topnav">
+    <a href="/" >官网首页</a>
+    <a href="https://www.hamiguaemoji.de5.net/ruanzhu/" class="cur">软著代办</a>
+    <a href="https://mc-find.de5.net/" >哈密瓜SMP</a>
+    <a href="https://hamiguaemoji.github.io/yindun/">隐盾</a>
+  </nav>
+  <span class="topbar-sp"></span>
+  <a class="topbar-copy" href="#lianxi">💬 QQ咨询</a>
+  <button class="topbar-menu" id="menu-btn" aria-label="打开目录">☰</button>
+</div>
+<div class="drawer-mask" id="drawer-mask"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head"><span>哈密瓜工作室</span><button class="drawer-close" id="drawer-close" aria-label="关闭">×</button></div>
+  <a href="/" data-close><img class="dicon" src="melon.png" alt="">&nbsp;&nbsp;官网首页</a>
+  <a href="https://www.hamiguaemoji.de5.net/ruanzhu/" data-close><img class="dicon" src="melon.png" alt="">&nbsp;&nbsp;软著代办</a>
+  <a href="https://mc-find.de5.net/" data-close><img class="dicon" src="melon.png" alt="">&nbsp;&nbsp;哈密瓜SMP</a>
+  <a href="https://hamiguaemoji.github.io/yindun/" data-close><img class="dicon" src="https://hamiguaemoji.github.io/yindun/icon.png" alt="" onerror="this.outerHTML='🛡️'">&nbsp;&nbsp;隐盾</a>
+</aside>
+<script>
+(function(){
+  var d=document.getElementById('drawer'),m=document.getElementById('drawer-mask');
+  function close(){d.classList.remove('on');m.classList.remove('on')}
+  document.getElementById('menu-btn').onclick=function(){d.classList.add('on');m.classList.add('on')};
+  document.getElementById('drawer-close').onclick=close;m.onclick=close;
+  d.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
+})();
+</script>
+
 
 <nav><div class="wrap">
   <a class="logo" href="https://www.hamiguaemoji.de5.net/">哈密瓜<b>工作室</b></a><a class="logo" style="margin-left:6px;color:#6b7891" href="index.html">· 软著申请</a>
