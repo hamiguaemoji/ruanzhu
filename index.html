@@ -15,7 +15,7 @@
         padding:10px max(20px,calc(50vw - 620px));background:rgba(11,15,21,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line,#243040);box-sizing:border-box}
 .brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:#e8ecf4;flex:0 0 auto}
 .brand img{width:26px;height:26px;border-radius:10px}
-.brand b{font-size:15px;font-weight:700;letter-spacing:.5px}
+.bsep{color:#8a94a6;font-weight:400;margin:0 2px}.brand b{font-size:15px;font-weight:700;letter-spacing:.5px}
 .topnav{display:flex;gap:4px;margin-left:8px}
 .topnav a{color:#a9b6c6;text-decoration:none;font-size:13.5px;padding:7px 12px;border-radius:999px;white-space:nowrap}
 .topnav a:hover{color:#e8ecf4;background:rgba(255,255,255,.06)}
@@ -24,7 +24,7 @@
 .topbar-copy{font-size:13.5px;color:#fff;background:#3b82f6;padding:8px 16px;border-radius:999px;font-weight:600;flex:0 0 auto;border:none;cursor:pointer;text-decoration:none;display:inline-block;white-space:nowrap}
 .topbar-menu{display:none;background:#151c26;border:1px solid #243040;color:#e8ecf4;font-size:15px;padding:7px 11px;border-radius:999px;font-family:inherit;cursor:pointer}
 @media(max-width:900px){.topnav{display:none}.topbar-menu{display:block}}
-@media(max-width:600px){.brand b{font-size:14px}.topbar{padding:10px 14px}.topbar-copy{padding:7px 12px;font-size:12.5px}}
+@media(max-width:600px){.bsep{color:#8a94a6;font-weight:400;margin:0 2px}.brand b{font-size:14px}.topbar{padding:10px 14px}.topbar-copy{padding:7px 12px;font-size:12.5px}}
 .drawer-mask{position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:.22s;z-index:60}
 .drawer-mask.on{opacity:1;pointer-events:auto}
 .drawer{position:fixed;top:0;left:0;bottom:0;width:236px;background:#0f1620;border-right:1px solid #243040;
@@ -37,8 +37,7 @@
 .dicon{width:18px;height:18px;border-radius:5px;margin-right:8px;vertical-align:-4px}
 </style>
 <div class="topbar">
-  <a class="brand" href="#"><img src="melon.png" alt="软著代办"><b>软著代办</b></a>
-  <nav class="topnav">
+  <a class="brand" href="https://www.hamiguaemoji.de5.net/"><img src="melon.png" alt="哈密瓜工作室"><b>哈密瓜工作室</b></a><span class="bsep">·</span><a class="brand" href="index.html"><b>软著代办</b></a>  <nav class="topnav">
     <a href="#fuwu">服务</a>
     <a href="#liucheng">流程</a>
     <a href="#baozhang">保障</a>
